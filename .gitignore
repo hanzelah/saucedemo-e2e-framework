@@ -1,0 +1,40 @@
+# Build / test outputs
+[Ss]eleniumFramework/bin/
+[Ss]eleniumFramework/obj/
+[Ss]eleniumFramework/TestResults/
+*.dll
+*.pdb
+*.exe
+*.cache
+[Bb]uild/
+[Oo]ut/
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nupkg
+*.snupkg
+packages/
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+[Tt]emp/
+[Tt]mp/
+
